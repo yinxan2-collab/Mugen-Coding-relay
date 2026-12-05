@@ -5,6 +5,7 @@ The goal is simple:
 Play MUGEN anywhere, instantly.
 
 Whether you're on Windows, Linux, macOS, Android, ChromeOS, or other browser-supported platforms, MUGEN Web Engine aims to provide a seamless way to launch and enjoy community-created fighting game content without traditional installation barriers.
+<img width="2268" height="1226" alt="Fullscreen" src="https://github.com/user-attachments/assets/a7240719-4ea0-4622-ac20-bb95be66386c" />
 
 Features
 Browser-based MUGEN gameplay
